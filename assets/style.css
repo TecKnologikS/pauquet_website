@@ -161,7 +161,7 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--blue); outline
 .kit-views { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 520px; margin: 0 auto; }
 .kit-view svg { width: 100%; height: auto; display: block; }
 .kit-shape { fill: var(--kit-fill); stroke: var(--kit-stroke); stroke-width: 2; stroke-linejoin: round; }
-.pin circle { fill: var(--ink); }
+.pin circle, .pin rect { fill: var(--ink); }
 .pin text {
   fill: #fff;
   font-family: "Inter", sans-serif;
