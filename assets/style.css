@@ -170,6 +170,7 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--blue); outline
   text-anchor: middle;
   dominant-baseline: central;
 }
+.pin-s text { font-size: 11px; }
 .kit-label { text-align: center; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); margin-top: 6px; }
 .kit figcaption { font-size: 14px; font-weight: 400; color: var(--ink-soft); margin-top: 16px; text-align: center; }
 @media (min-width: 900px) { .kit { position: sticky; top: 24px; } }
