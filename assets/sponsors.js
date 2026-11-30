@@ -18,16 +18,16 @@
 const EMPLACEMENTS = [
   { zone: 1, titre: "Poitrine", precision: "partenaire principal", videos: 6, sponsor: null },
   { zone: 2, titre: "Haut du dos", precision: "le plus visible à vélo", videos: 4, sponsor: null },
-  { zone: 3, titre: "Flancs", precision: "", videos: 3, sponsor: null },
-  { zone: 3, titre: "Flancs", precision: "", videos: 3, sponsor: null },
+  { zone: 3, titre: "Manches", precision: "", videos: 3, sponsor: null },
+  { zone: 3, titre: "Manches", precision: "", videos: 3, sponsor: null },
   { zone: 4, titre: "Cuisses", precision: "", videos: 2, sponsor: null },
   { zone: 4, titre: "Cuisses", precision: "", videos: 2, sponsor: null },
-  { zone: 5, titre: "Épaules et bas du dos", precision: "soutiens locaux", videos: 1, sponsor: null },
-  { zone: 5, titre: "Épaules et bas du dos", precision: "soutiens locaux", videos: 1, sponsor: null },
-  { zone: 5, titre: "Épaules et bas du dos", precision: "soutiens locaux", videos: 1, sponsor: null },
-  { zone: 5, titre: "Épaules et bas du dos", precision: "soutiens locaux", videos: 1, sponsor: null },
-  { zone: 6, titre: "Côté cœur", precision: "", videos: null, sponsor: "Papa & Maman, Papi & Mamie", note: "sponsors fondateurs" },
-  { zone: 7, titre: "Poitrine", precision: "club", videos: null, sponsor: "TNT Ézanville" },
+  { zone: 5, titre: "Sous la poitrine", precision: "de chaque côté de la fermeture", videos: 1, sponsor: null },
+  { zone: 5, titre: "Sous la poitrine", precision: "de chaque côté de la fermeture", videos: 1, sponsor: null },
+  { zone: 6, titre: "Bas du dos", precision: "", videos: 1, sponsor: null },
+  { zone: 6, titre: "Bas du dos", precision: "", videos: 1, sponsor: null },
+  { zone: 7, titre: "Côté cœur", precision: "", videos: null, sponsor: "Papa & Maman, Papi & Mamie", note: "sponsors fondateurs" },
+  { zone: 8, titre: "Poitrine", precision: "club", videos: null, sponsor: "TNT Ézanville" },
 ];
 
 /* ---- Affichage (pas besoin de modifier ce qui suit) ---- */
